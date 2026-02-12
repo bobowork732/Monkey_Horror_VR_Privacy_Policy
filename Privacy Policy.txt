@@ -1,0 +1,145 @@
+Privacy Policy
+
+Monkey Horror VR
+Last Updated: February 11, 2026
+
+1. Introduction
+
+Welcome to Monkey Horror VR (“we,” “our,” or “us”).
+Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our virtual reality game.
+
+By downloading, installing, or playing Monkey Horror VR, you agree to this Privacy Policy.
+
+2. Information We Collect
+A. Information We Do Not Collect
+
+We do not collect:
+
+Your real name
+
+Your home address
+
+Your private messages
+
+Payment information directly (payments are handled by the platform store)
+
+B. Information We May Collect
+
+Depending on the platform (Meta Quest, SteamVR, etc.), we may collect:
+
+Username or Player ID (provided by the platform)
+
+Gameplay Data (levels completed, scores, achievements)
+
+Device Information (VR headset type, system version)
+
+Crash Reports & Diagnostics (to fix bugs and improve performance)
+
+Approximate Region/Country (for server optimization)
+
+We do not collect precise location data.
+
+3. VR Data & Sensors
+
+Monkey Horror VR may use:
+
+Head tracking
+
+Hand tracking or controller movement
+
+Room-scale movement data
+
+This data is processed in real-time for gameplay and is not stored on our servers unless required for multiplayer synchronization.
+
+4. How We Use Information
+
+We use collected data to:
+
+Improve gameplay experience
+
+Fix bugs and crashes
+
+Improve performance and graphics
+
+Maintain multiplayer features (if applicable)
+
+Prevent cheating or abuse
+
+We do not sell your personal information.
+
+5. Third-Party Services
+
+Monkey Horror VR may use third-party services such as:
+
+Meta (Oculus) Platform Services
+
+Steam Services
+
+Unity Analytics (if enabled)
+
+Cloud save systems
+
+These services may collect data according to their own privacy policies.
+
+We encourage you to review the privacy policies of the platform you are using.
+
+6. Multiplayer & Voice Chat (If Applicable)
+
+If the game includes multiplayer or voice chat:
+
+Voice communication is processed through platform services.
+
+We do not permanently record voice chats.
+
+Players are responsible for appropriate behavior.
+
+Parents should supervise younger players when using online features.
+
+7. Children’s Privacy
+
+Monkey Horror VR is not intended for children under 13 years old (or the minimum age required by your platform).
+
+We do not knowingly collect personal information from children under the required age.
+
+If you believe a child has provided personal information, please contact us so we can remove it.
+
+8. Data Security
+
+We use reasonable security measures to protect your information. However, no system is 100% secure.
+
+9. Data Retention
+
+We keep gameplay and analytics data only as long as necessary to:
+
+Provide services
+
+Improve the game
+
+Comply with legal obligations
+
+You may request data deletion where applicable.
+
+10. Your Rights
+
+Depending on your location (Canada, USA, EU, etc.), you may have the right to:
+
+Access your data
+
+Request deletion
+
+Request correction
+
+To make a request, contact us using the information below.
+
+11. Changes to This Policy
+
+We may update this Privacy Policy from time to time.
+Changes will be posted with a new “Last Updated” date.
+
+12. Contact Us
+
+If you have questions about this Privacy Policy, contact:
+
+Email: support@monkeyhorrorvr.com
+
+Developer: Monkey Horror VR Team
